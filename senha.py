@@ -1,3 +1,10 @@
 import random, string
-senha = ''.join(random.choices(string.ascii_letters + string.digits, k=12))
-print(f"Sua senha: {senha}")
+
+letras = string.ascii_letters
+numeros = string.digits
+simbolos = "!@#$%&*"
+
+todas = letras + numeros + simbolos
+senha = "".join(random.choice(todas) for i in range(12))
+print("Tua senha forte é:", senha)
+print("Guarda bem!")
